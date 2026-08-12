@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ecommerce UI Project
 
-## Getting Started
+Este proyecto es una tienda online construida con Next.js y Tailwind CSS, inspirada en el diseño original ubicado en el directorio `design/`.
 
-First, run the development server:
+## Descripción
+
+- Interfaz de tienda responsiva con página principal, página de shop, detalles de producto y carrito.
+- Navegación dinámica entre categorías y productos.
+- Modo móvil optimizado para filtros, menú y presentación de productos.
+- Uso de imágenes reales en `public/images/` para que la experiencia visual coincida con el diseño.
+
+## Imágenes de diseño
+
+Las imágenes de referencia usadas para el diseño se encuentran en `design/`:
+
+- `Cart.jpg`
+- `cartmobile.jpg`
+- `Category Page.jpg`
+- `Categorymobile.png`
+- `Filters.png`
+- `Homepage.jpg`
+- `Homepagemobile.jpg`
+- `Product Detail Mobile.jpg`
+- `Product Detail Page.jpg`
+
+## Uso
+
+1. Instala dependencias:
+
+```bash
+npm install
+```
+
+2. Inicia el servidor de desarrollo:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. Abre el proyecto en tu navegador en:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Estructura principal
 
-## Learn More
+- `app/page.tsx` - Página de inicio.
+- `app/shop/page.tsx` - Página de listado de productos con filtros.
+- `app/product/[slug]/page.tsx` - Página de detalle de producto.
+- `app/cart/page.tsx` - Página del carrito.
+- `app/components/` - Componentes reutilizables como `Header`, `Footer` y `ProductCard`.
+- `app/lib/data.ts` - Datos de productos, categorías y rutas de imagen.
+- `public/images/` - Imágenes usadas en la tienda.
+- `design/` - Mockups y capturas de la UI de diseño.
 
-To learn more about Next.js, take a look at the following resources:
+## Autor
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Jesús Cabrera — Programador Fullstack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+LinkedIn: https://www.linkedin.com/in/jes%C3%BAs-gregorio-cabrera-marin-09217928/
 
-## Deploy on Vercel
+## Notas
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Si quieres usar tus propias imágenes del diseño, colócalas en `public/images/` y actualiza las rutas en `app/lib/data.ts`.
+- El proyecto está listo para adaptarse a nuevas categorías y productos con datos estáticos.

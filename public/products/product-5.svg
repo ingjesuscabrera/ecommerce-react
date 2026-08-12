@@ -1,0 +1,14 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="check" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#fdf2f8" />
+      <rect x="40" y="40" width="40" height="40" fill="#fdf2f8" />
+      <rect x="40" width="40" height="40" fill="#fecdd3" />
+      <rect y="40" width="40" height="40" fill="#fecdd3" />
+    </pattern>
+  </defs>
+  <rect width="800" height="800" fill="#ffe4e6" />
+  <rect x="140" y="180" width="520" height="420" rx="70" fill="url(#check)" />
+  <text x="400" y="460" font-family="Arial, sans-serif" font-size="56" fill="#9f1239" text-anchor="middle">CHECK</text>
+  <text x="400" y="540" font-family="Arial, sans-serif" font-size="34" fill="#9f1239" text-anchor="middle">Shirt</text>
+</svg>
